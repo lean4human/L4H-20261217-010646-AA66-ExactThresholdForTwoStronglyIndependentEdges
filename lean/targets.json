@@ -9,5 +9,34 @@
   "harness_revision": "4b61356bc65d05ed90cee2f342db5cae1e8c2381",
   "repository": "lean4human/L4H-20261217-010646-AA66-ExactThresholdForTwoStronglyIndependentEdges",
   "schema": "mathesis.paper-targets.v1",
-  "targets": {}
+  "targets": {
+    "proposition": {
+      "kind": "written-result",
+      "state": "preparing",
+      "target_digest": "3c4aaff52d974695e5d171b670c3be4b95636081e615ad3a5c6aca4dc3b8c03e",
+      "source": {
+        "revision": "55b9330eeb6a1887bed7732c4d6a4eca2827141d",
+        "path": "README.md",
+        "sha256": "0199c7a64855c043fd6bfc599bf90b1cb2f7528b5f88cfc10c4afe91553d7406",
+        "authors": [
+          "Paul Erdős",
+          "Jaroslav Nešetřil"
+        ],
+        "locator": "Erdős (1988), page 81, item 1 and the edge-distance threshold paragraph. Chung, Gyárfás, Tuza and Trotter (1990), page 131, Section 3 and Theorem 4. Erdős Problems 934, the discussion of distance two.",
+        "prior_credit": "Erdős and Nešetřil posed the two-edge question independently of the work of Bermond, Bond, Paoli and Peyrat. Chung, Gyárfás, Tuza and Trotter proved the exact maximum edge count for graphs with no strongly independent pair in both parity cases, and supplied the extremal construction.\nErdős 和 Nešetřil 独立于 Bermond、Bond、Paoli 和 Peyrat 的工作提出此问题。Chung、Gyárfás、Tuza 和 Trotter 证明了奇偶两种情形下无强独立边对的图的最大边数，并给出取等构造。"
+      },
+      "reading": {
+        "en": {
+          "statement": "Let $h_2(d)$ be the least integer $m$ such that every graph under consideration with at least $m$ edges has two edges at distance at least two. Two edges meet this distance requirement exactly when their four endpoints are distinct and there is no edge between an endpoint of one and an endpoint of the other. They then induce a pair of disjoint edges.\n\nLet $B(d)$ be given by\n$$\nB(d) =\n\\begin{cases}\n\\dfrac{5d^2}{4} & \\text{if } d \\text{ is even},\\\\[4pt]\n\\dfrac{5d^2-2d+1}{4} & \\text{if } d \\text{ is odd}.\n\\end{cases}\n$$\n\nThe exact threshold is $h_2(d)=B(d)+1$. Thus $B(d)+1$ edges always force such a pair, and for every $d$ some graph of maximum degree at most $d$ has exactly $B(d)$ edges with no such pair. For $d\\ge 2$, the sharpness examples are five-cycle blow-ups. For even $d$, each class has size $d/2$. For odd $d$, two consecutive classes have size $(d+1)/2$ and the other three have size $(d-1)/2$.",
+          "title": "Exact Edge Threshold for Two Strongly Independent Edges",
+          "value": "The target states both the forcing bound and an extremal witness for each degree cap. This fixes the one-edge difference between the largest avoiding graph and the first forced pair."
+        },
+        "zh": {
+          "statement": "记 $h_2(d)$ 为使得任意满足假设且至少有 $m$ 条边的图都含有两条距离至少为二的边的最小整数 $m$。两条边满足此距离条件，当且仅当它们的四个端点互不相同，且两条边的端点之间没有连边。此时四个端点诱导出恰好两条不相交的边。\n\n令 $B(d)$ 由下式给出。\n$$\nB(d) =\n\\begin{cases}\n\\dfrac{5d^2}{4} & \\text{若 } d \\text{ 为偶数},\\\\[4pt]\n\\dfrac{5d^2-2d+1}{4} & \\text{若 } d \\text{ 为奇数}.\n\\end{cases}\n$$\n\n精确阈值为 $h_2(d)=B(d)+1$。因此，至少 $B(d)+1$ 条边一定迫使上述边对出现。对每个 $d$，也存在一个最大度至多为 $d$、恰有 $B(d)$ 条边的图，其中没有这样的边对。对 $d\\ge 2$，取等例由五边形膨胀得到。$d$ 为偶数时，每类有 $d/2$ 个顶点。$d$ 为奇数时，相邻两类各有 $(d+1)/2$ 个顶点，其余三类各有 $(d-1)/2$ 个顶点。",
+          "title": "迫使出现两条强独立边的精确边数阈值",
+          "value": "目标对每个度数上限同时给出必然出现边对的上界和取等例，明确了最大规避边数与最小强制边数相差一条边。"
+        }
+      }
+    }
+  }
 }
